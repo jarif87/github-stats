@@ -1,0 +1,19 @@
+name: Optional profile cache warming
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 */6 * * *'
+permissions: {}
+jobs:
+  warm:
+    if: ${{ vars.ENABLE_CACHE_WARM == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Call authenticated warming endpoint
+        env:
+          WARM_URL: ${{ vars.WARM_URL }}
+          WARM_SECRET: ${{ secrets.WARM_SECRET }}
+        run: |
+          test -n "$WARM_URL" && test -n "$WARM_SECRET"
+          curl --fail --silent --show-error --max-time 15 -H "Authorization: Bearer $WARM_SECRET" "$WARM_URL"

@@ -1,0 +1,146 @@
+
+      <svg
+        width="495"
+        height="167"
+        viewBox="0 0 495 167"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+        role="img"
+        aria-labelledby="descId"
+      >
+        <title id="titleId"></title>
+        <desc id="descId"></desc>
+        <style>
+          .header {
+            font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
+            fill: #2f80ed;
+            animation: fadeInAnimation 0.8s ease-in-out forwards;
+          }
+          @supports(-moz-appearance: auto) {
+            /* Selector detects Firefox */
+            .header { font-size: 15.5px; }
+          }
+          
+    .stat {
+      font: 600 14px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif;
+      fill: #434d58;
+    }
+    .bold { font-weight: 700; }
+    .lang-name {
+      font: 400 11px "Segoe UI", Ubuntu, Sans-Serif;
+      fill: #434d58;
+    }
+    .lang-value {
+      font: 400 10px "Segoe UI", Ubuntu, Sans-Serif;
+      fill: #434d58;
+      opacity: 0.9;
+    }
+    .axis-label {
+      font: 400 9px "Segoe UI", Ubuntu, Sans-Serif;
+      fill: #434d58;
+      opacity: 0.72;
+    }
+    .donut-center {
+      font: 700 12px "Segoe UI", Ubuntu, Sans-Serif;
+      fill: #2f80ed;
+    }
+    .donut-subtitle {
+      font: 400 8px "Segoe UI", Ubuntu, Sans-Serif;
+      fill: #434d58;
+      opacity: 0.8;
+    }
+    .lang-legend-item, .lang-bar-row, .rank-row {
+      animation: fadeInAnimation 0.35s ease-in-out forwards;
+    }
+    .lang-legend-item:nth-of-type(1), .lang-bar-row:nth-of-type(1), .rank-row:nth-of-type(1) { animation-delay: 40ms; }
+    .lang-legend-item:nth-of-type(2), .lang-bar-row:nth-of-type(2), .rank-row:nth-of-type(2) { animation-delay: 80ms; }
+    .lang-legend-item:nth-of-type(3), .lang-bar-row:nth-of-type(3), .rank-row:nth-of-type(3) { animation-delay: 120ms; }
+    .lang-legend-item:nth-of-type(4), .lang-bar-row:nth-of-type(4), .rank-row:nth-of-type(4) { animation-delay: 160ms; }
+    .lang-legend-item:nth-of-type(5), .lang-bar-row:nth-of-type(5), .rank-row:nth-of-type(5) { animation-delay: 200ms; }
+  
+
+          
+      /* Animations */
+      @keyframes scaleInAnimation {
+        from {
+          transform: translate(-5px, 5px) scale(0);
+        }
+        to {
+          transform: translate(-5px, 5px) scale(1);
+        }
+      }
+      @keyframes fadeInAnimation {
+        from {
+          opacity: 0;
+        }
+        to {
+          opacity: 1;
+        }
+      }
+    
+          
+        </style>
+
+        
+
+        <rect
+          data-testid="card-bg"
+          x="0.5"
+          y="0.5"
+          rx="4.5"
+          height="99%"
+          stroke="#e4e2e2"
+          width="494"
+          fill="#fffefe"
+          stroke-opacity="1"
+        />
+
+        
+      <g
+        data-testid="card-title"
+        transform="translate(25, 35)"
+      >
+        <g transform="translate(0, 0)">
+      <text
+        x="0"
+        y="0"
+        class="header"
+        data-testid="header"
+      >Most Used Languages</text>
+    </g>
+      </g>
+    
+
+        <g
+          data-testid="main-card-body"
+          transform="translate(0, 55)"
+        >
+          
+    <svg data-testid="lang-items" x="25">
+      
+        <g class="lang-bar-row" transform="translate(0, 0)">
+          <text data-testid="lang-name" x="0" y="10" class="lang-name">HTML</text>
+          <text x="445" y="10" text-anchor="end" class="lang-value">40.00%</text>
+          <rect x="0" y="17" width="445" height="7" rx="3.5" fill="#e4e2e2" opacity="0.3"/>
+          <rect data-testid="lang-progress" x="0" y="17" width="178.00" height="7" rx="3.5" fill="#0f0"/>
+        </g>
+      
+        <g class="lang-bar-row" transform="translate(0, 29)">
+          <text data-testid="lang-name" x="0" y="10" class="lang-name">javascript</text>
+          <text x="445" y="10" text-anchor="end" class="lang-value">40.00%</text>
+          <rect x="0" y="17" width="445" height="7" rx="3.5" fill="#e4e2e2" opacity="0.3"/>
+          <rect data-testid="lang-progress" x="0" y="17" width="178.00" height="7" rx="3.5" fill="#0ff"/>
+        </g>
+      
+        <g class="lang-bar-row" transform="translate(0, 58)">
+          <text data-testid="lang-name" x="0" y="10" class="lang-name">css</text>
+          <text x="445" y="10" text-anchor="end" class="lang-value">20.00%</text>
+          <rect x="0" y="17" width="445" height="7" rx="3.5" fill="#e4e2e2" opacity="0.3"/>
+          <rect data-testid="lang-progress" x="0" y="17" width="89.00" height="7" rx="3.5" fill="#ff0"/>
+        </g>
+      
+    </svg>
+  
+        </g>
+      </svg>
+    

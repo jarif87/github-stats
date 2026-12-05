@@ -1,0 +1,37 @@
+{
+  "functions": {
+    "api/*.js": {
+      "maxDuration": 10
+    },
+    "api/**/*.js": {
+      "maxDuration": 10
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/api/trophy"
+    },
+    {
+      "source": "/trophy",
+      "destination": "/api/trophy"
+    },
+    {
+      "source": "/api/contributions",
+      "destination": "/api/contributions.js"
+    },
+    {
+      "source": "/api/contribution-stats",
+      "destination": "/api/contribution-stats.js"
+    }
+  ],
+  "regions": [
+    "iad1"
+  ],
+  "crons": [
+    {
+      "path": "/api/warm",
+      "schedule": "0 3 * * *"
+    }
+  ]
+}

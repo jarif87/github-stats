@@ -1,0 +1,203 @@
+{
+  "captured_from": {
+    "trophy": "Original ryo-ma/github-profile-trophy TypeScript renderer, transpiled to ESM JavaScript with TypeScript 5.8.3 without trophy rendering edits",
+    "stats_cards": "Original anuraghazra/github-readme-stats ESM renderer modules and fixtures extracted from original unit tests",
+    "top_languages": "Current merged top-language renderer with all six layouts, including the distinct-color vertical column chart",
+    "contributions": "Current contribution-calendar renderer and fixture-backed contribution statistics cards",
+    "v2": "Intentional stats and contribution design changes; original two golden files preserved in parity/v1"
+  },
+  "captured_at": "2026-12-04",
+  "capture_runtime": "Node.js 22.16.0",
+  "trophy_fixture": "tests/fixtures/trophy-user-info.json",
+  "stats_fixtures": "tests/fixtures/parity-data.js",
+  "contribution_fixture": "tests/fixtures/contributions-user.json",
+  "cases": [
+    {
+      "file": "contribution-stats-cards.svg",
+      "bytes": 4327,
+      "sha256": "49cebcb8642f98dde206778f481399f3aa3e05358ba620247922b273411aed3b"
+    },
+    {
+      "file": "contribution-stats-donut.svg",
+      "bytes": 3822,
+      "sha256": "a28f1767999dd12866ea31a6ef24bc618aa75ad5767f79ff9cc9cbcc839cb418"
+    },
+    {
+      "file": "contributions-helix.svg",
+      "bytes": 43734,
+      "sha256": "49ab6cfa6a58dde070ab1e976824e046e92661355b9d805cd29f8ce9047da7bd"
+    },
+    {
+      "file": "contributions-snake.svg",
+      "bytes": 49498,
+      "sha256": "dbc5800eef0a2763fab1da1858ddc5c622c9dcd08958ca79d2ab081e87463b74"
+    },
+    {
+      "file": "contributions.svg",
+      "bytes": 63806,
+      "sha256": "320c1a8d74b60f7347f58dc768f727a52a05495b04177aff003a2104981b0b61"
+    },
+    {
+      "file": "error-no-link.svg",
+      "bytes": 703,
+      "sha256": "f78ad57375aaf7a5501095ca72f215373e8f864abc478f4d80513673d84781c2"
+    },
+    {
+      "file": "error.svg",
+      "bytes": 739,
+      "sha256": "3f087f2a6a309fdf6022ce0a04476cd0e43ba713e68b123c89d0676212caa38b"
+    },
+    {
+      "file": "gist.svg",
+      "bytes": 4656,
+      "sha256": "f4aa5653641bdca11a7e4c6450ea69d6b3ce5ca9c571a8b85e18598ffbf19dbc"
+    },
+    {
+      "file": "pin.svg",
+      "bytes": 4659,
+      "sha256": "a1c9707d303531bafc0294e6f966a34370a59ed6fb2eae5a9b7c94201ca4bf6f"
+    },
+    {
+      "file": "stats.svg",
+      "bytes": 7750,
+      "sha256": "ed73f8c85bdfad1105476bd1e1c85d9e5eaf26fa5b77693aea5b507c27f023e7"
+    },
+    {
+      "file": "top-langs-bars.svg",
+      "bytes": 4529,
+      "sha256": "54501a3d44a99c5909ef8bff6fc945fec16d28e61055322e0243eda58dd9226a"
+    },
+    {
+      "file": "top-langs-column.svg",
+      "bytes": 6881,
+      "sha256": "86630f9905f2cc5dedc814e601a5934688862e359bd631bd8513b860f42e4023"
+    },
+    {
+      "file": "top-langs-compact.svg",
+      "bytes": 4524,
+      "sha256": "0a28190185094a351d9f3e1b3275c6ade3be8f97dcc9d54ced1a1873272eddca"
+    },
+    {
+      "file": "top-langs-donut-vertical.svg",
+      "bytes": 5536,
+      "sha256": "23ff0f58c781773e950e621e7dfd671bf413631df36381f08b75e7e9a8f1fee7"
+    },
+    {
+      "file": "top-langs-donut.svg",
+      "bytes": 5536,
+      "sha256": "23ff0f58c781773e950e621e7dfd671bf413631df36381f08b75e7e9a8f1fee7"
+    },
+    {
+      "file": "top-langs-horizontal.svg",
+      "bytes": 4879,
+      "sha256": "7ccd516e98808fcd31d211de9912547e4aac6448c8437326c2c8320cd5d39727"
+    },
+    {
+      "file": "top-langs-normal.svg",
+      "bytes": 4524,
+      "sha256": "0a28190185094a351d9f3e1b3275c6ade3be8f97dcc9d54ced1a1873272eddca"
+    },
+    {
+      "file": "top-langs-pie.svg",
+      "bytes": 5536,
+      "sha256": "23ff0f58c781773e950e621e7dfd671bf413631df36381f08b75e7e9a8f1fee7"
+    },
+    {
+      "file": "top-langs-ranked.svg",
+      "bytes": 5511,
+      "sha256": "fc7da2a6157d311032b7e32476620a51571c6fca7f37b3595c650e2e2dc430a3"
+    },
+    {
+      "file": "trophy/adaptive-column.svg",
+      "bytes": 87687,
+      "sha256": "be1d8f7631f5d0729bad93ea0434240d3186bf1cf1514e4c05620f8bb26236f6"
+    },
+    {
+      "file": "trophy/column-3-row-2.svg",
+      "bytes": 87693,
+      "sha256": "247490966539d2cf1bab3730c32131e4b0163908dc2adba9642d60e524668718"
+    },
+    {
+      "file": "trophy/column-3.svg",
+      "bytes": 87693,
+      "sha256": "001fc40a91c35bb02c65478b81235e04d4c055c4fcf5cb096b278f0017bd2c3b"
+    },
+    {
+      "file": "trophy/default.svg",
+      "bytes": 87687,
+      "sha256": "8d982ddf6e6681a4a18c67d300eba6b8d6b70cfb5973aae433e3761e7d07d717"
+    },
+    {
+      "file": "trophy/dracula.svg",
+      "bytes": 87890,
+      "sha256": "35da159fccfa5909b5d64a9174e0a4e8dcf656b26c0f9839f707de9920e2442f"
+    },
+    {
+      "file": "trophy/exclude-rank-sss.svg",
+      "bytes": 77117,
+      "sha256": "603faa8d09734dea067842612ae76c592437d7c12273c886d507f9b0617e5487"
+    },
+    {
+      "file": "trophy/exclude-title-stars.svg",
+      "bytes": 77841,
+      "sha256": "f7531b22ac952341691d4bcd51abad4318cec5ee9d0d3775d3a6773b9060fff1"
+    },
+    {
+      "file": "trophy/flat.svg",
+      "bytes": 87687,
+      "sha256": "91cab780d1da6b8dfd6769fa8c9e2af1ea1ea1772a60b9a67186458d559f9635"
+    },
+    {
+      "file": "trophy/gruvbox.svg",
+      "bytes": 87890,
+      "sha256": "bb6ee980e607992f70aa9d9d48eb0569c12782e09d046541e4d9b395e1d6ed68"
+    },
+    {
+      "file": "trophy/margins.svg",
+      "bytes": 87687,
+      "sha256": "8e62be2259dc7496824f71ed9ac1f7a5b689566025578e603fb84274ba09a165"
+    },
+    {
+      "file": "trophy/no-bg.svg",
+      "bytes": 87687,
+      "sha256": "a9991018796eff1fbd29dcddf21a1fbe9b896e62230e098ba1f4e8f82347f918"
+    },
+    {
+      "file": "trophy/no-frame.svg",
+      "bytes": 87687,
+      "sha256": "0009b0d8c5ce14e263d1749d05e346146ee0c27cb611915046c1320a2a256518"
+    },
+    {
+      "file": "trophy/nord.svg",
+      "bytes": 87890,
+      "sha256": "f5bee035a4f000796151996c0165b9904c85058a8d66b84505dddbf1df440b29"
+    },
+    {
+      "file": "trophy/onedark.svg",
+      "bytes": 87821,
+      "sha256": "74950299af71d523bb7178e5aa7521367bae2f7801389db7fbb1875bd5d763fb"
+    },
+    {
+      "file": "trophy/rank-sss.svg",
+      "bytes": 10723,
+      "sha256": "1c4228b4a4b731037cdcea9cf94c087dd28fc8bb63a34d549bfddc26ce0ed98e"
+    },
+    {
+      "file": "trophy/title-stars.svg",
+      "bytes": 9999,
+      "sha256": "854e73098d917c5de2185cf5ed84d740ecb5d387d9d450e2cbd2aeb2dfaa3d68"
+    },
+    {
+      "file": "wakatime.svg",
+      "bytes": 4069,
+      "sha256": "e8880072042d94104491eaa106da2c8242445b79e7d050e94b1249ce4f38ca34"
+    }
+  ],
+  "notes": [
+    "Trophy golden SVGs remain generated from the original trophy renderer and are checked byte-for-byte.",
+    "Stats, repository pin, gist, WakaTime, and error-card golden SVGs remain unchanged from the existing merged baseline.",
+    "Top-language golden SVGs cover normal, bars, pie, ranked, and horizontal layouts. The normal, bars, and pie outputs were intentionally updated for overlap-safe labels and values.",
+    "Contribution graph and contribution-statistics golden SVGs use the checked-in contribution calendar fixture and deterministic, non-animated rendering.",
+    "Run node scripts/verify-parity.js to compare every complete SVG string. Use --update only when intentionally changing a rendering baseline."
+  ]
+}

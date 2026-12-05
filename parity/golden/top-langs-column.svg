@@ -1,0 +1,229 @@
+
+      <svg
+        width="495"
+        height="290"
+        viewBox="0 0 495 290"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+        role="img"
+        aria-labelledby="descId"
+      >
+        <title id="titleId"></title>
+        <desc id="descId"></desc>
+        <style>
+          .header {
+            font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
+            fill: #70a5fd;
+            animation: fadeInAnimation 0.8s ease-in-out forwards;
+          }
+          @supports(-moz-appearance: auto) {
+            /* Selector detects Firefox */
+            .header { font-size: 15.5px; }
+          }
+          
+    .stat {
+      font: 600 14px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif;
+      fill: #38bdae;
+    }
+    .bold { font-weight: 700; }
+    .lang-name {
+      font: 400 11px "Segoe UI", Ubuntu, Sans-Serif;
+      fill: #38bdae;
+    }
+    .lang-value {
+      font: 400 10px "Segoe UI", Ubuntu, Sans-Serif;
+      fill: #38bdae;
+      opacity: 0.9;
+    }
+    .axis-label {
+      font: 400 9px "Segoe UI", Ubuntu, Sans-Serif;
+      fill: #38bdae;
+      opacity: 0.72;
+    }
+    .donut-center {
+      font: 700 12px "Segoe UI", Ubuntu, Sans-Serif;
+      fill: #70a5fd;
+    }
+    .donut-subtitle {
+      font: 400 8px "Segoe UI", Ubuntu, Sans-Serif;
+      fill: #38bdae;
+      opacity: 0.8;
+    }
+    .lang-legend-item, .lang-bar-row, .rank-row {
+      animation: fadeInAnimation 0.35s ease-in-out forwards;
+    }
+    .lang-legend-item:nth-of-type(1), .lang-bar-row:nth-of-type(1), .rank-row:nth-of-type(1) { animation-delay: 40ms; }
+    .lang-legend-item:nth-of-type(2), .lang-bar-row:nth-of-type(2), .rank-row:nth-of-type(2) { animation-delay: 80ms; }
+    .lang-legend-item:nth-of-type(3), .lang-bar-row:nth-of-type(3), .rank-row:nth-of-type(3) { animation-delay: 120ms; }
+    .lang-legend-item:nth-of-type(4), .lang-bar-row:nth-of-type(4), .rank-row:nth-of-type(4) { animation-delay: 160ms; }
+    .lang-legend-item:nth-of-type(5), .lang-bar-row:nth-of-type(5), .rank-row:nth-of-type(5) { animation-delay: 200ms; }
+  
+           .column-bar-group { animation: fadeInAnimation 0.35s ease-in-out forwards; }
+           .column-bar-group:nth-of-type(1) { animation-delay: 40ms; }
+           .column-bar-group:nth-of-type(2) { animation-delay: 80ms; }
+           .column-bar-group:nth-of-type(3) { animation-delay: 120ms; }
+           .column-bar-group:nth-of-type(4) { animation-delay: 160ms; }
+           .column-bar-group:nth-of-type(5) { animation-delay: 200ms; }
+           .column-value {
+             font: 600 8px "Segoe UI", Ubuntu, Sans-Serif;
+             fill: #38bdae;
+           }
+
+          
+      /* Animations */
+      @keyframes scaleInAnimation {
+        from {
+          transform: translate(-5px, 5px) scale(0);
+        }
+        to {
+          transform: translate(-5px, 5px) scale(1);
+        }
+      }
+      @keyframes fadeInAnimation {
+        from {
+          opacity: 0;
+        }
+        to {
+          opacity: 1;
+        }
+      }
+    
+          
+        </style>
+
+        
+
+        <rect
+          data-testid="card-bg"
+          x="0.5"
+          y="0.5"
+          rx="4.5"
+          height="99%"
+          stroke="#e4e2e2"
+          width="494"
+          fill="#1a1b27"
+          stroke-opacity="1"
+        />
+
+        
+      <g
+        data-testid="card-title"
+        transform="translate(25, 35)"
+      >
+        <g transform="translate(0, 0)">
+      <text
+        x="0"
+        y="0"
+        class="header"
+        data-testid="header"
+      >Most Used Languages</text>
+    </g>
+      </g>
+    
+
+        <g
+          data-testid="main-card-body"
+          transform="translate(0, 55)"
+        >
+          
+    <svg data-testid="lang-items" x="25">
+      
+    <g data-testid="column-chart">
+      
+        <g class="axis-group">
+          <line x1="28" y1="14" x2="443" y2="14" stroke="#e4e2e2" stroke-width="1" opacity="0.25"/>
+          <text x="22" y="17" text-anchor="end" class="axis-label">100%</text>
+        </g>
+      
+        <g class="axis-group">
+          <line x1="28" y1="50.25" x2="443" y2="50.25" stroke="#e4e2e2" stroke-width="1" opacity="0.25"/>
+          <text x="22" y="53.25" text-anchor="end" class="axis-label">75%</text>
+        </g>
+      
+        <g class="axis-group">
+          <line x1="28" y1="86.5" x2="443" y2="86.5" stroke="#e4e2e2" stroke-width="1" opacity="0.25"/>
+          <text x="22" y="89.5" text-anchor="end" class="axis-label">50%</text>
+        </g>
+      
+        <g class="axis-group">
+          <line x1="28" y1="122.75" x2="443" y2="122.75" stroke="#e4e2e2" stroke-width="1" opacity="0.25"/>
+          <text x="22" y="125.75" text-anchor="end" class="axis-label">25%</text>
+        </g>
+      
+        <g class="axis-group">
+          <line x1="28" y1="159" x2="443" y2="159" stroke="#e4e2e2" stroke-width="1" opacity="0.25"/>
+          <text x="22" y="162" text-anchor="end" class="axis-label">0%</text>
+        </g>
+      
+      <line x1="28" y1="159" x2="443" y2="159" stroke="#e4e2e2" stroke-width="1.2" opacity="0.55"/>
+      
+        <g class="column-bar-group" transform="translate(0, 0)">
+          <rect
+            data-testid="column-bar"
+            x="28"
+            y="14"
+            width="134"
+            height="145"
+            rx="5"
+            fill="#3B82F6"
+          />
+          <text x="95" y="10" text-anchor="middle" class="column-value">100.00%</text>
+          <text
+            data-testid="lang-name"
+            x="95"
+            y="177"
+            text-anchor="end"
+            transform="rotate(-45 95 177)"
+            class="lang-name"
+          >HTML</text>
+        </g>
+      
+        <g class="column-bar-group" transform="translate(0, 0)">
+          <rect
+            data-testid="column-bar"
+            x="168"
+            y="14"
+            width="134"
+            height="145"
+            rx="5"
+            fill="#F59E0B"
+          />
+          <text x="235" y="10" text-anchor="middle" class="column-value">100.00%</text>
+          <text
+            data-testid="lang-name"
+            x="235"
+            y="185"
+            text-anchor="end"
+            transform="rotate(-45 235 185)"
+            class="lang-name"
+          >javascr…</text>
+        </g>
+      
+        <g class="column-bar-group" transform="translate(0, 0)">
+          <rect
+            data-testid="column-bar"
+            x="308"
+            y="86.5"
+            width="134"
+            height="72.5"
+            rx="5"
+            fill="#10B981"
+          />
+          <text x="375" y="80.5" text-anchor="middle" class="column-value">50.00%</text>
+          <text
+            data-testid="lang-name"
+            x="375"
+            y="177"
+            text-anchor="end"
+            transform="rotate(-45 375 177)"
+            class="lang-name"
+          >css</text>
+        </g>
+      
+    </g>
+  
+    </svg>
+  
+        </g>
+      </svg>
+    
